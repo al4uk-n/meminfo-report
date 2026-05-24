@@ -1,0 +1,17 @@
+[package]
+name = "meminfo-report"
+version = "0.1.0"
+edition = "2021"
+authors = ["al4uk-n"]
+description = "Report memory pressure from /proc/meminfo with warning and critical thresholds."
+license = "MIT"
+
+[lib]
+name = "meminfo_core"
+path = "src/lib.rs"
+
+[[bin]]
+name = "meminfo"
+path = "src/main.rs"
+
+[dependencies]
